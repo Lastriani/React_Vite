@@ -1,0 +1,58 @@
+.diskon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.diskon-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  width: 350px;
+}
+
+.diskon-form .form-group {
+  margin-bottom: 15px;
+}
+
+.diskon-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.diskon-form input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.button-group button {
+  flex: 1;
+  margin: 0 5px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button-group button:hover {
+  background-color: #0056b3;
+}
+
+.hasil {
+  margin-top: 20px;
+  font-size: 15px;
+}

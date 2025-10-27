@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Tugas PRG4_M3_P1</title>
+      <style>
+         /* ====== STYLE DASAR ====== */
+         body {
+            font-family: "Poppins", "Segoe UI", sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #6a85b6, #bac8e0);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+         }
+
+         /* ====== JUDUL ====== */
+         h1 {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.2em;
+            letter-spacing: 0.5px;
+            text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.15);
+         }
+
+         /* ====== DAFTAR TUGAS ====== */
+         ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            width: 90%;
+            max-width: 700px;
+         }
+
+         /* ====== CARD TUGAS ====== */
+         li {
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            padding: 30px 20px;
+            transition: transform 0.2s ease;
+         }
+
+         /* tanpa hover animasi, tapi tetap bisa diberi sedikit interaksi */
+         li:hover {
+            transform: scale(1.02);
+         }
+
+         /* ====== LINK ====== */
+         a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #3a66b3;
+            font-size: 1.1em;
+            letter-spacing: 0.3px;
+         }
+
+         /* ====== RESPONSIF ====== */
+         @media (max-width: 600px) {
+            h1 {
+               font-size: 1.7em;
+            }
+            li {
+               padding: 25px 15px;
+            }
+            a {
+               font-size: 1em;
+            }
+         }
+      </style>
+   </head>
+   <body>
+      <h1>Daftar Tugas PRG4_React_Vite</h1>
+      <ul>
+         <li><a href="ProgramDiskon/diskon.jsx">Program Diskon 1</a></li>
+         <li><a href="ProgramDiskon2/diskon2.jsx">Program Diskon 2</a></li>
+      </ul>
+   </body>
+</html>
